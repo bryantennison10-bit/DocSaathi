@@ -1,0 +1,74 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- SVG coordinates (1024 canvas) scaled into the adaptive-icon safe zone -->
+    <group
+        android:pivotX="0"
+        android:pivotY="0"
+        android:scaleX="0.086"
+        android:scaleY="0.086"
+        android:translateX="6.6"
+        android:translateY="12.4">
+
+        <!-- soft shadow -->
+        <path
+            android:fillAlpha="0.28"
+            android:fillColor="#111A68"
+            android:pathData="M299,213c0,-35 28,-63 63,-63h236l171,171v464c0,35 -28,63 -63,63H362c-35,0 -63,-28 -63,-63V213Z" />
+
+        <!-- paper -->
+        <path android:pathData="M286,198c0,-35 28,-63 63,-63h236l171,171v464c0,35 -28,63 -63,63H349c-35,0 -63,-28 -63,-63V198Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="292"
+                    android:startY="177"
+                    android:endX="731"
+                    android:endY="786"
+                    android:startColor="#FFFFFF"
+                    android:endColor="#E8ECFF" />
+            </aapt:attr>
+        </path>
+
+        <!-- folded corner -->
+        <path
+            android:fillColor="#D8DDF9"
+            android:pathData="M585,135v127c0,25 20,45 45,45h125L585,135Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M585,135v127c0,25 20,45 45,45h125"
+            android:strokeColor="#C5CCF1"
+            android:strokeLineJoin="round"
+            android:strokeWidth="10" />
+
+        <!-- text lines -->
+        <path
+            android:fillColor="#A9B1D8"
+            android:pathData="M381,382h256a14,14 0 0 1 0,28h-256a14,14 0 0 1 0,-28z" />
+        <path
+            android:fillColor="#A9B1D8"
+            android:pathData="M381,455h200a14,14 0 0 1 0,28h-200a14,14 0 0 1 0,-28z" />
+        <path
+            android:fillColor="#A9B1D8"
+            android:pathData="M381,528h239a14,14 0 0 1 0,28h-239a14,14 0 0 1 0,-28z" />
+        <path
+            android:fillColor="#A9B1D8"
+            android:pathData="M381,601h146a14,14 0 0 1 0,28h-146a14,14 0 0 1 0,-28z" />
+
+        <!-- teal check badge -->
+        <path
+            android:fillColor="#14B8A6"
+            android:pathData="M538,691a139,139 0 1 1 278,0a139,139 0 1 1 -278,0z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M611,688l45,46l91,-99"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="35" />
+    </group>
+</vector>
